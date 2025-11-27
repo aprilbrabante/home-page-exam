@@ -1,0 +1,182 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+    font-family: "Raleway", sans-serif!important;
+}
+
+navbar {
+    background-color: white;
+}
+
+.nav-link {
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: white!important;
+    background-color: black;
+}
+
+/* .main {
+    background: url(./images/me.png)no-repeat;
+    background-size: contain;
+    
+    background-position: center;
+    width: 100%;
+    height: 95vh;
+} */
+
+/* .main {
+    background-color: whitesmoke;
+} */
+
+.main {
+    background-image: url("./images/pluto.JPG");
+    background-size: cover;       /* makes the image fill the section */
+    background-position: center;  /* keeps the focus centered */
+    background-repeat: no-repeat; /* prevents repeating tiles */
+    min-height: 100vh;            /* optional: makes the section full screen */
+}
+
+#profilePic {
+    background: url(./images/me.png)no-repeat;
+    background-size: contain;
+    /* background-color: red; */
+    background-position: center;
+    min-height: 500px;   
+    /* border-radius: 100%; */
+}
+
+.main h3, h1 {
+    color: #ffdd57;
+}
+
+.main p {
+    color: #f1f1f1;
+    font-size: 1.3rem;
+}
+
+.main h6 {
+    color: #ED5565;
+}
+
+.main .bt1 {
+    background-color: #ffdd57;   /* gold */
+    color: #000000;              /* black text */
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.main .bt1:hover {
+    background-color: #f1c93b;   /* slightly darker gold */
+    color: #000000;
+    text-decoration: none;
+}
+
+.carousel-section h2 {
+    color: #ffdd57; /* gold accent */
+    font-weight: 700;
+}
+
+.carousel-section img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carousel-item h5 {
+    color: #000000;  
+}
+
+.carousel-item p {
+    color: #000000;  
+}
+
+/* .main .bt1 {
+    height: 55px;
+    width: 138px;
+    background-color: rgb(233, 20, 109);
+    color: white;
+    outline: none;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px 32px;
+	border-radius: 999px;
+}
+
+.main .bt1:hover {
+    background-color: rgb(202, 18, 95);
+    transition: 0.5s;
+} */
+
+/* #profilePic {
+    max-height: 600px;
+} */
+
+.main img {
+    box-shadow: 10px 10px 5px 0px rgba(219,178,178,0.75);
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(219,178,178,0.75);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(219,178,178,0.75);
+}
+
+.progress {
+    background-color: rgb(223, 219, 219);
+    justify-content: flex-start;
+    border-radius: 50px;
+    align-items: center;
+    position: relative;
+    display: flex;
+    height: 25px;
+    width: 100%;
+}
+
+.pro-value1 {
+    animation: load1 3s normal forwards;
+    border-radius: 50px;
+    background-color: #ED5565;
+    height: 25px;
+    width: 0;
+}
+
+.progress p {
+    color: white;
+    padding-left: 20px!important;
+
+}
+
+@keyframes load1 {
+    0% {
+        width: 0;
+    }
+    100% {
+        width: 98%;
+    }
+}
+
+#submit {
+	color: #FFFFFF;
+    font-weight: bold;
+	padding: 12px 32px;
+	border-radius: 999px;
+	background-color: rgb(202, 18, 95);
+}
+
+footer {
+	background: #B59066;
+	line-height: 100%;
+
+}
+
+.section-color {
+    color: #48CFAD;
+}
